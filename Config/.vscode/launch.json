@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "EEG Web App",
+            "type": "python",
+            "request": "launch",
+            "program": "app.py",
+            "console": "integratedTerminal",
+            "env": {
+                "FLASK_ENV": "development"
+            },
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "EEG App Launcher",
+            "type": "python",
+            "request": "launch",
+            "program": "run_eeg_app.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--debug",
+                "--host",
+                "0.0.0.0"
+            ]
+        }
+    ]
+}

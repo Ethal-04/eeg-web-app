@@ -1,0 +1,23 @@
+# Core web framework
+Flask==2.3.3
+Flask-SocketIO==5.3.6
+
+# Data processing and analysis
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.11.2
+
+# Excel file handling
+openpyxl==3.1.2
+
+# Hardware libraries (optional - for Raspberry Pi/real EEG hardware)
+# Uncomment these lines if using real hardware:
+# adafruit-circuitpython-ads1x15==2.2.21
+# adafruit-blinka==8.22.1
+
+# Additional utilities
+python-socketio[client]==5.8.0
+eventlet==0.33.3
+
+# For development/debugging
+python-dotenv==1.0.0
